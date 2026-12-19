@@ -1,0 +1,7 @@
+# Allow only the showcase documentation and its workflow illustration.
+*
+!/.gitignore
+!/README.md
+!/assets/
+!/assets/diagrams/
+!/assets/diagrams/workflow.svg
