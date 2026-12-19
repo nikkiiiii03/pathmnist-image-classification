@@ -16,7 +16,7 @@ The official PathMNIST benchmark in MedMNIST contains 28 × 28 RGB patches acros
 
 ### Workflow and model comparison
 
-![High-level workflow from data validation and preprocessing to model selection, held-out evaluation, and error analysis](assets/diagrams/workflow.svg)
+![PathMNIST classification workflow](diagrams/workflow.svg)
 
 The workflow validates images and labels, normalizes pixels, and selects model settings on validation data before scoring a held-out test split. SVM and MLP use flattened pixel features. The CNN keeps the spatial layout and learns features with convolutions. The implementation supports SVM and MLP parameter searches and KerasTuner RandomSearch for CNNs.
 
@@ -50,7 +50,7 @@ MedMNIST 的官方 PathMNIST 基准包含九类 28 × 28 RGB 图像块。历史�
 
 ### 工作流程与模型对比
 
-流程先校验图像和标签、归一化像素，再用验证集选择模型设置，最后在独立留出的测试集上评估。SVM 和 MLP 使用展平的像素特征。CNN 保留图像空间结构，并通过卷积学习特征。实现支持 SVM 和 MLP 的参数搜索，以及通过 KerasTuner RandomSearch 搜索 CNN 参数。[流程图](assets/diagrams/workflow.svg)
+流程先校验图像和标签、归一化像素，再用验证集选择模型设置，最后在独立留出的测试集上评估。SVM 和 MLP 使用展平的像素特征。CNN 保留图像空间结构，并通过卷积学习特征。实现支持 SVM 和 MLP 的参数搜索，以及通过 KerasTuner RandomSearch 搜索 CNN 参数。![PathMNIST classification workflow](diagrams/workflow.svg)
 
 评估使用准确率、宏平均 F1、加权 F1、各类别的精确率与召回率，以及混淆矩阵。各类别的结果用于定位错误集中的标签。
 
@@ -82,7 +82,7 @@ MedMNIST 的官方 PathMNIST 基準包含九類 28 × 28 RGB 影像區塊。歷�
 
 ### 工作流程與模型比較
 
-流程先檢查影像和標籤、正規化像素，再以驗證集選擇模型設定，最後使用獨立保留的測試集評估。SVM 和 MLP 使用展平的像素特徵。CNN 保留影像空間結構，並透過卷積學習特徵。實作支援 SVM 和 MLP 的參數搜尋，以及透過 KerasTuner RandomSearch 搜尋 CNN 參數。[流程圖](assets/diagrams/workflow.svg)
+流程先檢查影像和標籤、正規化像素，再以驗證集選擇模型設定，最後使用獨立保留的測試集評估。SVM 和 MLP 使用展平的像素特徵。CNN 保留影像空間結構，並透過卷積學習特徵。實作支援 SVM 和 MLP 的參數搜尋，以及透過 KerasTuner RandomSearch 搜尋 CNN 參數。![PathMNIST classification workflow](diagrams/workflow.svg)
 
 評估採用準確率、宏平均 F1、加權 F1、各類別的精確率與召回率，以及混淆矩陣。各類別的結果用於辨識錯誤集中的標籤。
 
