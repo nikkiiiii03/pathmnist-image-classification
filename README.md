@@ -1,4 +1,4 @@
-# PathMNIST 病理组织图像九分类
+# PathMNIST Histopathology Image Classification | PathMNIST 病理组织图像九分类
 
 **A Comparative Study of SVM, MLP and CNN**
 
